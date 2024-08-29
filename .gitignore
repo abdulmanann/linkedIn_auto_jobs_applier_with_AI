@@ -8,6 +8,7 @@ open_ai_calls.json
 _*
 .venv
 generated_cv*
-.vscode
 chrome_profile
 answers.json
+config.bat
+node_modules
